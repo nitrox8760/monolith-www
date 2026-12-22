@@ -1,7 +1,6 @@
 {
-  "generatedAt": "2026-08-23T18:32:47.525Z",
+  "generatedAt": "2026-12-22T23:06:41.966Z",
   "fixedAt": "2026-07-14T10:30:00.000Z",
-  "kind": "samples",
   "scenario": "fail",
   "testType": "duration",
   "source": {
@@ -39,7 +38,7 @@
       "id": "periodic-certificate",
       "title": "Emergency Lighting Periodic Inspection and Testing Certificate",
       "pdf": "periodic-certificate.pdf",
-      "pageCount": 4,
+      "pageCount": 3,
       "pages": [
         {
           "page": 1,
@@ -56,12 +55,6 @@
         {
           "page": 3,
           "file": "periodic-certificate-p3.png",
-          "width": 1190,
-          "height": 1683
-        },
-        {
-          "page": 4,
-          "file": "periodic-certificate-p4.png",
           "width": 1190,
           "height": 1683
         }
